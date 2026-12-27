@@ -155,7 +155,7 @@ body{font-family:'Montserrat',sans-serif;color:#fdf8f0;min-height:100vh;overflow
 <div class="pol"><div class="cw-duo"><div class="cmask"><video class="cv" src="duo1.mp4#t=0.1" loop muted playsinline webkit-playsinline preload="metadata"></video></div><div class="cmask"><video class="cv" src="duo2.mp4#t=0.1" loop muted playsinline webkit-playsinline preload="metadata"></video></div></div><div class="cap">Не только ради фильма</div></div>
 <div class="pol"><div class="frame"><img src="photo2.jpg" alt="Фото 2"></div><div class="cap">Самые тёплые объятия</div></div>
 <div class="pol"><div class="frame-full"><img src="cute.jpg" alt="Милота"></div><div class="cap">Милота 🥰</div></div>
-<div class="pol"><div class="frame"><img id="gal-img" src="gal1.jpg" alt="Галерея"><div class="gal-nav" style="left:10px" onclick="stepGal(-1)">←</div><div class="gal-nav" style="right:10px" onclick="stepGal(1)">→</div><div id="gal-num" class="gal-cnt">1 / 15</div></div><div class="cap">И еще немножко ✨</div></div>
+<div class="pol"><div class="frame"><img id="gal-img" src="gal1.jpg" alt="Галерея"><div class="gal-nav" style="left:10px" onclick="stepGal(-1)">←</div><div class="gal-nav" style="right:10px" onclick="stepGal(1)">→</div><div id="gal-num" class="gal-cnt">1 / 15</div></div><div class="cap">Наши лучшие кадры ✨</div></div>
 <div class="pol"><div class="frame" style="background:#0e0c0b"></div><div class="cap">Здесь будет еще одно наше воспоминание</div></div>
 </div>
 <div class="nw"><button class="btn" onclick="document.querySelectorAll('video').forEach(function(v){v.pause()});document.getElementById('s2').style.display='none';document.getElementById('s3').style.display='flex';window.scrollTo(0,0);launchFw(innerWidth*0.5,innerHeight*0.28,36)">Читать письмо 💌</button></div>
@@ -200,10 +200,27 @@ var dachSvg='<svg viewBox="0 0 180 90" width="22" height="11"><path d="M26 48 Q1
 function burstDachs(cx,cy,count){var hs=['❤️','💕','💛'];for(var i=0;i<count;i++){var el=document.createElement('div');el.className='fly-item';if(i%2===0){el.innerHTML=dachSvg;el.style.left=(cx-11)+'px';el.style.top=(cy-5)+'px'}else{el.textContent=hs[i%3];el.style.fontSize='0.72rem';el.style.left=(cx-6)+'px';el.style.top=(cy-6)+'px'}var ang=(Math.PI*2/count)*i+(Math.random()*.5-.25),dist=45+Math.random()*55;el.style.setProperty('--dx',Math.cos(ang)*dist+'px');el.style.setProperty('--dy',(Math.sin(ang)*dist-25)+'px');document.body.appendChild(el);setTimeout(function(node){node.remove()},1400,el)}}
 var comps=["Ты моё солнышко ☀️","У тебя самая прекрасная улыбка ✨","Ты самая милая 🥰","Ты настоящее сокровище 💎","Ты самая дорогая ❤️","Самая красивая ✨","Моё счастье 💫","Прелесть моя 💖","Та самая, особенная ✨","Просто вау! 😍","Пупсик 🥰","Обаяшка 💕","Булочка моя 🥐❤️","Невероятная ✨","Ты мой самый любимый человек ❤️","С тобой всегда так тепло и спокойно 🥰","Ты моё главное чудо ✨","Моя самая родная 💖","Ты делаешь каждый мой день лучше ☀️","Моё любимое уведомление в телефоне 📱❤️","Котёнок мой 🐾","Зайка моя 🐰❤️","Самая сладкая конфетка 🍬","Чудо моё расчудесное ✨","Малышка моя 💕","Золотце моё ✨","Самая уютная девочка в мире 🥰","В твоих глазах можно утонуть ✨","Ты прекрасна без всяких фильтров 😍","От твоей улыбки тает весь снег ❄️❤️","У тебя самый заразительный смех 😄💛","Ты с каждым днём всё красивее 🌹","Невозможно налюбоваться тобой 😍","Обожаю твоё чувство юмора 😂❤️","Ты невероятно добрая и искренняя 💖","С тобой даже молчать в кайф 🤍","Ты лучшая, и с этим не поспоришь 👑","Как же мне с тобой повезло 🍀❤️","Просто космос! 🌌✨"],cIdx=0;
 function pawClick(){document.getElementById('ring-lbl').textContent='ЖМИ ЕЩЁ • ЖМИ ЕЩЁ • ЖМИ •';var wrap=document.getElementById('paw-wrap'),btn=document.getElementById('paw-btn');btn.style.transform='scale(0.86)';setTimeout(function(){btn.style.transform='scale(1)'},120);var nx=16+Math.random()*(w-125),ny=70+Math.random()*(h-185);wrap.style.right='auto';wrap.style.bottom='auto';wrap.style.left=nx+'px';wrap.style.top=ny+'px';var pop=document.createElement('div');pop.className='comp-pop';pop.textContent=comps[cIdx%comps.length];cIdx++;pop.style.left=(28+Math.random()*44)+'vw';pop.style.top=(22+Math.random()*52)+'vh';document.body.appendChild(pop);setTimeout(function(el){el.remove()},3200,pop);for(var k=0;k<3;k++)burstDachs(w*(.3+Math.random()*.4),h*(.3+Math.random()*.4),4)}
-var fTimer;
-function fadeMusic(t){var m=document.getElementById('m');clearInterval(fTimer);fTimer=setInterval(function(){if(Math.abs(m.volume-t)<0.04){m.volume=t;clearInterval(fTimer)}else{m.volume+=(m.volume<t?0.04:-0.04)}},35)}
-function toggleVoice(){var v=document.getElementById('v-msg'),box=document.getElementById('v-btn'),ico=document.getElementById('v-ico');if(v.paused){fadeMusic(0.1);v.volume=1;v.play().then(function(){box.classList.add('playing');ico.textContent='❚❚'}).catch(function(){alert('Переконвертируй voice.mp3 в настоящий MP3-файл — сейчас он в формате OGG из Telegram')})}else{stopVoice()}}
-function stopVoice(){var v=document.getElementById('v-msg'),box=document.getElementById('v-btn'),ico=document.getElementById('v-ico');v.pause();v.currentTime=0;fadeMusic(0.9);box.classList.remove('playing');ico.textContent='▶'}
+function toggleVoice(){
+  var v=document.getElementById('v-msg'),m=document.getElementById('m'),box=document.getElementById('v-btn'),ico=document.getElementById('v-ico');
+  if(v.paused){
+    var t=m.currentTime;
+    m.src='music_quiet.mp3';
+    m.currentTime=t;
+    m.play().catch(function(){});
+    v.play().then(function(){
+      box.classList.add('playing');ico.textContent='❚❚';
+    }).catch(function(){});
+  }else{stopVoice()}
+}
+function stopVoice(){
+  var v=document.getElementById('v-msg'),m=document.getElementById('m'),box=document.getElementById('v-btn'),ico=document.getElementById('v-ico');
+  v.pause();v.currentTime=0;
+  var t=m.currentTime;
+  m.src='music.mp3';
+  m.currentTime=t;
+  m.play().catch(function(){});
+  box.classList.remove('playing');ico.textContent='▶';
+}
 document.addEventListener('click',function(e){if(e.target.closest('#paw-wrap')||e.target.closest('#v-btn')||e.target.closest('.gal-nav'))return;burstDachs(e.clientX,e.clientY,6)});
 </script>
 </body>
