@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>С Новым Годом, любимая ❤️</title>
+<link rel="stylesheet" href="https://googleapis.com">
+<style>
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+body{font-family:'Montserrat',sans-serif;color:#fdf8f0;min-height:100vh;overflow-x:hidden;background:radial-gradient(circle at 50% 25%,#5c1624 0%,#360912 60%,#1c0408 100%);position:relative}
+.lights{position:fixed;inset:0;pointer-events:none;z-index:0}
+.lights span{position:absolute;border-radius:50%;opacity:.4}
+.bg-scene{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:0;filter:blur(6px);opacity:.48}
+.orn{position:fixed;pointer-events:none;z-index:2;filter:drop-shadow(0 6px 12px rgba(0,0,0,.45))}
+.garland{position:fixed;top:0;left:0;width:100%;height:62px;pointer-events:none;z-index:50}
+.garland svg{width:100%;height:62px;display:block;overflow:visible}
+.bulb{animation:glowBulb 1.8s infinite alternate;transform-box:fill-box;transform-origin:center}
+.bulb:nth-child(4n+1){fill:#ffd166;filter:drop-shadow(0 0 6px #ffd166);animation-delay:0s}
+.bulb:nth-child(4n+2){fill:#ff5964;filter:drop-shadow(0 0 6px #ff5964);animation-delay:.45s}
+.bulb:nth-child(4n+3){fill:#4ecdc4;filter:drop-shadow(0 0 6px #4ecdc4);animation-delay:.9s}
+.bulb:nth-child(4n){fill:#ffe699;filter:drop-shadow(0 0 6px #ffe699);animation-delay:1.35s}
+@keyframes glowBulb{0%{opacity:.42;transform:scale(.88)}100%{opacity:1;transform:scale(1.15)}}
+#sc{position:fixed;inset:0;pointer-events:none;z-index:1}
+#fw{position:fixed;inset:0;pointer-events:none;z-index:15}
+.scr{position:relative;z-index:10;min-height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:20px 10px}
+.ec{background:rgba(45,10,18,.82);border:1px solid rgba(235,198,120,.4);border-radius:24px;padding:40px 28px;max-width:340px;box-shadow:0 16px 35px rgba(0,0,0,.5);cursor:pointer;transition:transform .2s ease}
+.ec:active{transform:scale(.98)}
+.env{font-size:4.5rem;margin-bottom:16px;animation:fe 2.5s ease-in-out infinite}
+@keyframes fe{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+.t1{font-family:'Cormorant Garamond',serif;font-size:2.9rem;font-weight:600;color:#f3d285;margin-bottom:18px;line-height:1.15}
+.tx1{font-size:1rem;line-height:1.65;color:#ede4d3;max-width:330px;margin-bottom:36px}
+.btn{background:linear-gradient(135deg,#d4af37 0%,#aa771c 50%,#d4af37 100%);border:1px solid #fbe6a2;padding:17px 38px;font-size:1.05rem;font-weight:600;color:#1c1108;border-radius:50px;cursor:pointer;box-shadow:0 8px 20px rgba(0,0,0,.4);font-family:'Montserrat',sans-serif}
+#s1,#s2,#s3{display:none}
+#s2{position:relative;z-index:10;max-width:460px;margin:0 auto;padding:65px 22px 70px}
+.t2{font-family:'Cormorant Garamond',serif;font-size:2.8rem;text-align:center;color:#f3d285;margin-bottom:42px}
+.list{display:flex;flex-direction:column;gap:46px;margin-bottom:50px}
+.pol{position:relative;background:linear-gradient(180deg,#fffdf9 0%,#f7f1e3 100%);padding:16px 16px 26px;border-radius:3px;box-shadow:0 12px 26px rgba(0,0,0,.5);border:1px solid #e6dcc8}
+.pol:nth-child(odd){transform:rotate(-2deg)}
+.pol:nth-child(even){transform:rotate(1.8deg)}
+.pol::before{content:"";position:absolute;top:-13px;left:50%;transform:translateX(-50%) rotate(-2deg);width:95px;height:24px;background:rgba(218,185,123,.65);z-index:5}
+.pol:nth-child(even)::before{transform:translateX(-50%) rotate(3deg);background:rgba(243,210,133,.55)}
+.frame{width:100%;aspect-ratio:1/1;background:#110f0e;border-radius:2px;overflow:hidden;position:relative}
+.frame img{width:100%;height:100%;object-fit:cover;display:block}
+.frame-full{width:100%;background:#1c1917;border-radius:2px;overflow:hidden}
+.frame-full img{width:100%;height:auto;display:block}
+.gal-nav{position:absolute;top:50%;transform:translateY(-50%);width:36px;height:36px;border-radius:50%;background:rgba(28,17,8,.72);border:1px solid #f3d285;color:#fbe6a2;font-size:1.1rem;font-weight:700;display:flex;align-items:center;justify-content:center;cursor:pointer;z-index:4}
+.gal-nav:active{transform:translateY(-50%) scale(.9)}
+.gal-cnt{position:absolute;bottom:10px;right:10px;background:rgba(28,17,8,.75);color:#fbe6a2;padding:3px 10px;border-radius:20px;font-size:.75rem;font-weight:600;border:1px solid rgba(243,210,133,.4)}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:10px;width:100%}
+.duo .sub{aspect-ratio:3/4;background:#1c1917;border-radius:2px;overflow:hidden;border:2px solid #fff;box-shadow:0 4px 10px rgba(0,0,0,.2)}
+.duo .sub video,.duo .sub img{width:100%;height:100%;object-fit:cover;display:block}
+.cw{width:100%;aspect-ratio:1/1;background:radial-gradient(circle,#efe7d6 0%,#dfd3bc 100%);display:flex;justify-content:center;align-items:center;border-radius:2px}
+.cw-duo{display:grid;grid-template-columns:1fr 1fr;gap:10px;width:100%;padding:6px;background:radial-gradient(circle,#efe7d6 0%,#dfd3bc 100%);border-radius:2px}
+.cw-duo .cmask{width:100%;aspect-ratio:1/1;height:auto;border:2px solid #fff;box-shadow:0 4px 10px rgba(0,0,0,.2)}
+.cmask{width:88%;height:88%;border-radius:50%;overflow:hidden;border:4px solid #fffdf9;box-shadow:0 6px 16px rgba(0,0,0,.28);background:#2c221e;transform:translateZ(0)}
+.cv{width:100%;height:100%;object-fit:cover;display:block}
+.trio{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;width:100%;padding:10px;background:radial-gradient(circle,#efe7d6 0%,#dfd3bc 100%);border-radius:2px}
+.trio .cmask{width:47%;aspect-ratio:1/1;border-width:3px}
+.cap{font-family:'Caveat',cursive;font-size:1.75rem;font-weight:600;text-align:center;margin-top:16px;color:#2c221e;line-height:1.2}
+.nw{text-align:center;margin-top:10px}
+.env-stage{position:relative;width:98%;max-width:560px;display:flex;flex-direction:column;align-items:center}
+.env-back{position:absolute;bottom:-14px;width:92%;height:230px;background:linear-gradient(180deg,#4a0e1b 0%,#2b060e 100%);border:1.5px solid #d4af37;border-radius:10px;box-shadow:0 22px 45px rgba(0,0,0,.85);z-index:1;animation:envFadeOut 1.8s ease forwards}
+.env-flap{position:absolute;top:0;left:0;width:100%;height:115px;background:linear-gradient(180deg,#6e1628,#450b17);clip-path:polygon(0 0,50% 100%,100% 0);transform-origin:top;animation:flapOpen .7s ease-out forwards}
+.env-front{position:absolute;bottom:0;left:0;width:100%;height:150px;background:linear-gradient(180deg,#591120,#330710);clip-path:polygon(0 100%,0 15%,50% 65%,100% 15%,100% 100%);border-radius:0 0 10px 10px;z-index:4;pointer-events:none}
+.env-seal{position:absolute;top:92px;left:50%;transform:translateX(-50%);width:36px;height:36px;border-radius:50%;background:radial-gradient(circle,#f3d285,#aa771c);border:2px solid #fbe6a2;box-shadow:0 4px 10px rgba(0,0,0,.6);z-index:5;display:flex;align-items:center;justify-content:center;font-size:.9rem;color:#2b060e}
+@keyframes flapOpen{0%{transform:rotateX(0deg)}100%{transform:rotateX(180deg)}}
+@keyframes envFadeOut{0%,65%{opacity:1;transform:translateY(0)}100%{opacity:0;transform:translateY(55px);pointer-events:none}}
+.postcard{position:relative;z-index:3;background:#efe4ce;color:#3b2d22;border-radius:8px;padding:24px 18px 28px;width:100%;display:flex;flex-direction:column;justify-content:space-between;text-align:left;box-shadow:0 24px 50px rgba(0,0,0,.75);border:1px solid #dccaa8;animation:pullOutLetter 1.45s cubic-bezier(.22,1,.36,1) forwards}
+@keyframes pullOutLetter{0%{opacity:0;transform:translateY(110px) scale(.86)}40%{opacity:1;transform:translateY(-18px) scale(.97)}100%{opacity:1;transform:translateY(0) scale(1) rotate(-.8deg)}}
+.pct{display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:14px}
+.pcc{font-family:'Cormorant Garamond',serif;font-size:1.05rem;line-height:1.2;color:#5c4938;text-align:center;margin-top:4px;margin-left:8px;letter-spacing:.6px}
+.pcs{width:56px;height:66px;border:2px dashed #5c4938;padding:4px;display:flex;align-items:center;justify-content:center;text-align:center;font-size:.5rem;font-weight:600;line-height:1.2;color:#5c4938;letter-spacing:.5px;background:rgba(255,255,255,.25)}
+.pcl{background-image:repeating-linear-gradient(transparent,transparent 27px,#b8a484 28px);padding-top:2px;font-family:'Caveat',cursive;font-size:1.38rem;font-weight:600;line-height:28px;color:#2b1e16}
+.pcl p{margin-bottom:14px}
+.lend{font-family:'Caveat',cursive;font-size:1.6rem;font-weight:700;color:#781826;text-align:center;margin-top:12px;padding-top:8px}
+.v-box{margin:16px auto 4px;background:linear-gradient(135deg,#5c1624,#360912);border:1.5px solid #d4af37;border-radius:50px;padding:10px 18px;display:flex;align-items:center;gap:12px;max-width:295px;cursor:pointer;box-shadow:0 6px 16px rgba(0,0,0,.28);transition:transform .15s ease}
+.v-box:active{transform:scale(.96)}
+.v-play{width:36px;height:36px;border-radius:50%;background:linear-gradient(135deg,#d4af37,#aa771c);color:#1c1108;display:flex;align-items:center;justify-content:center;font-size:.95rem;font-weight:700;flex-shrink:0}
+.v-waves{display:flex;align-items:center;gap:3px;height:20px}
+.v-waves span{width:3px;background:#f3d285;border-radius:2px;transition:height .2s}
+.v-box.playing .v-waves span{animation:waveAnim .6s ease-in-out infinite alternate}
+.v-box.playing .v-waves span:nth-child(even){animation-delay:.2s}
+.v-box.playing .v-waves span:nth-child(3n){animation-delay:.4s}
+@keyframes waveAnim{0%{height:5px}100%{height:19px}}
+.v-lbl{font-family:'Montserrat',sans-serif;font-size:.78rem;font-weight:600;color:#fdf8f0;line-height:1.2}
+.bk{margin-top:20px;font-size:.9rem;color:#f3d285;opacity:.85;cursor:pointer;text-decoration:underline;position:relative;z-index:6}
+#paw-wrap{position:fixed;bottom:18px;right:16px;z-index:99;width:98px;height:98px;display:flex;align-items:center;justify-content:center;cursor:pointer;transition:left .55s cubic-bezier(.34,1.56,.64,1),top .55s cubic-bezier(.34,1.56,.64,1)}
+.ring-txt{position:absolute;inset:0;width:100%;height:100%;animation:spinTxt 10s linear infinite;pointer-events:none}
+@keyframes spinTxt{100%{transform:rotate(360deg)}}
+#paw-btn{width:58px;height:58px;border-radius:50%;background:linear-gradient(135deg,#d4af37,#aa771c);border:2px solid #fbe6a2;box-shadow:0 6px 20px rgba(0,0,0,.6);display:flex;align-items:center;justify-content:center;transition:transform .12s ease}
+.comp-pop{position:fixed;z-index:100;background:linear-gradient(135deg,rgba(56,10,20,.96),rgba(32,5,11,.96));border:1.5px solid #f3d285;color:#fdf8f0;padding:12px 22px;border-radius:50px;font-family:'Caveat',cursive;font-size:1.65rem;font-weight:700;white-space:nowrap;box-shadow:0 12px 28px rgba(0,0,0,.65);pointer-events:none;animation:popFloat 3.2s cubic-bezier(.22,1,.36,1) forwards}
+@keyframes popFloat{0%{opacity:0;transform:translate(-50%,20px) scale(.7)}15%{opacity:1;transform:translate(-50%,0) scale(1.05)}25%{transform:translate(-50%,-4px) scale(1)}80%{opacity:1;transform:translate(-50%,-18px) scale(1)}100%{opacity:0;transform:translate(-50%,-35px) scale(.9)}}
+.fly-item{position:fixed;z-index:95;pointer-events:none;animation:flyScatter 1.4s cubic-bezier(.2,.8,.3,1) forwards}
+@keyframes flyScatter{0%{opacity:1;transform:translate(0,0) scale(.6)}100%{opacity:0;transform:translate(var(--dx),var(--dy)) scale(1.15)}}
+</style>
+</head>
+<body onscroll="var vs=document.querySelectorAll('video'),h=innerHeight;for(var i=0;i<vs.length;i++){var r=vs[i].getBoundingClientRect();if(r.top<h*0.75&&r.bottom>h*0.25){if(vs[i].paused)vs[i].play().catch(function(){})}else{if(!vs[i].paused)vs[i].pause()}}">
+<audio id="m" src="music.mp3#t=24" loop preload="none"></audio>
+<audio id="v-msg" preload="auto" onended="stopVoice()"><source src="voice.mp3" type="audio/mpeg"><source src="voice.ogg" type="audio/ogg"></audio>
+<div class="garland">
+<svg viewBox="0 0 400 62" preserveAspectRatio="none">
+<path d="M-10,6 Q100,48 210,12 Q310,48 410,6" fill="none" stroke="rgba(243,210,133,.45)" stroke-width="1.4"/>
+<path d="M-10,14 Q140,4 260,42 Q350,14 410,18" fill="none" stroke="rgba(243,210,133,.28)" stroke-width="1"/>
+<ellipse class="bulb" cx="22" cy="19" rx="4.2" ry="6.5"/><ellipse class="bulb" cx="55" cy="27" rx="4.2" ry="6.5"/>
+<ellipse class="bulb" cx="92" cy="31" rx="4.2" ry="6.5"/><ellipse class="bulb" cx="130" cy="28" rx="4.2" ry="6.5"/>
+<ellipse class="bulb" cx="168" cy="21" rx="4.2" ry="6.5"/><ellipse class="bulb" cx="208" cy="15" rx="4.2" ry="6.5"/>
+<ellipse class="bulb" cx="246" cy="25" rx="4.2" ry="6.5"/><ellipse class="bulb" cx="285" cy="31" rx="4.2" ry="6.5"/>
+<ellipse class="bulb" cx="324" cy="28" rx="4.2" ry="6.5"/><ellipse class="bulb" cx="362" cy="19" rx="4.2" ry="6.5"/>
+<ellipse class="bulb" cx="390" cy="12" rx="4.2" ry="6.5"/>
+</svg>
+</div>
+<div class="lights"><span style="width:240px;height:240px;top:8%;left:5%;background:radial-gradient(circle,rgba(255,190,85,.32),transparent 70%)"></span><span style="width:280px;height:280px;top:45%;left:55%;background:radial-gradient(circle,rgba(243,210,133,.28),transparent 70%)"></span><span style="width:240px;height:240px;top:75%;left:10%;background:radial-gradient(circle,rgba(255,158,68,.28),transparent 70%)"></span></div>
+<svg class="bg-scene" viewBox="0 0 400 700" preserveAspectRatio="xMidYMax slice">
+<path d="M0,580 Q110,535 230,575 Q320,545 400,570 L400,700 L0,700 Z" fill="#efe4ce" opacity=".32"/>
+<path d="M0,620 Q160,590 290,625 Q350,610 400,622 L400,700 L0,700 Z" fill="#fffdf9" opacity=".45"/>
+<polygon points="345,350 302,445 388,445" fill="#102b1b"/><polygon points="345,405 290,515 400,515" fill="#0c2114"/><polygon points="345,465 278,595 412,595" fill="#08170e"/>
+<polygon points="285,430 255,500 315,500" fill="#12301e"/><polygon points="285,475 245,565 325,565" fill="#0d2416"/>
+<polygon points="45,450 18,520 72,520" fill="#102b1b"/><polygon points="45,495 10,585 80,585" fill="#0b1f13"/>
+<path d="M138,490 Q135,472 145,460 Q140,445 152,435" fill="none" stroke="rgba(255,248,231,.35)" stroke-width="5" stroke-linecap="round"/>
+<rect x="130" y="492" width="12" height="24" fill="#2b120b"/>
+<rect x="74" y="535" width="84" height="58" rx="3" fill="#29110a"/>
+<polygon points="64,538 116,496 168,538" fill="#1c0a05"/>
+<path d="M64,538 L116,496 L168,538" fill="none" stroke="#fffdf9" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="88" y="550" width="22" height="22" rx="2" fill="#ffd166"/><line x1="99" y1="550" x2="99" y2="572" stroke="#29110a" stroke-width="2"/><line x1="88" y1="561" x2="110" y2="561" stroke="#29110a" stroke-width="2"/>
+<rect x="124" y="552" width="18" height="41" rx="2" fill="#1a0905"/>
+</svg>
+<svg class="orn" style="top:34px;left:14px;width:36px;height:66px" viewBox="0 0 40 75">
+<line x1="20" y1="0" x2="20" y2="24" stroke="#f3d285" stroke-width="1.5"/>
+<rect x="16" y="22" width="8" height="5" rx="1" fill="#d4af37"/>
+<circle cx="20" cy="44" r="16" fill="#9e1b2b"/><circle cx="15" cy="39" r="4" fill="rgba(255,255,255,.35)"/>
+</svg>
+<svg class="orn" style="top:34px;right:16px;width:32px;height:58px" viewBox="0 0 40 75">
+<line x1="20" y1="0" x2="20" y2="20" stroke="#f3d285" stroke-width="1.5"/>
+<rect x="16" y="18" width="8" height="5" rx="1" fill="#fbe6a2"/>
+<circle cx="20" cy="39" r="14" fill="#d4af37"/><circle cx="15" cy="34" r="3.5" fill="rgba(255,255,255,.45)"/>
+</svg>
+<canvas id="sc"></canvas>
+<canvas id="fw"></canvas>
+<div id="s0" class="scr"><div class="ec" onclick="var a=document.getElementById('m');if(a.paused){a.volume=0.9;a.currentTime=24;a.play()}document.getElementById('s0').style.display='none';document.getElementById('s1').style.display='flex';bigSalute()"><div class="env">💌</div><div class="tx1" style="margin-bottom:0">Тебе пришло новогоднее послание.<br><br><strong style="color:#f3d285">Нажми, чтобы открыть</strong></div></div></div>
+<div id="s1" class="scr"><h1 class="t1">С Новым Годом,<br>моя радость! ✨</h1><div class="tx1">Этот год пролетел незаметно, но в нём было столько тепла благодаря тебе. Я собрал здесь частичку наших воспоминаний...</div><button class="btn" onclick="var a=document.getElementById('m');if(a.paused){a.volume=0.9;a.currentTime=24;a.play()}document.getElementById('s1').style.display='none';document.getElementById('s2').style.display='block';window.scrollTo(0,0);var v1=document.querySelector('video');if(v1)v1.play().catch(function(){})">Ну-ка нажми 🎁</button></div>
+<div id="s2">
+<h2 class="t2">Наши моменты</h2>
+<div class="list">
+<div class="pol"><div class="cw"><div class="cmask"><video class="cv" src="circle1.mp4#t=0.1" loop muted playsinline webkit-playsinline preload="metadata"></video></div></div><div class="cap">Наша первая встреча</div></div>
+<div class="pol"><div class="frame"><img src="photo1.jpg" alt="Фото 1"></div><div class="cap">Из переписок - в реальность</div></div>
+<div class="pol"><div class="cw"><div class="cmask"><video class="cv" src="circle2.mp4#t=0.1" loop muted playsinline webkit-playsinline preload="metadata"></video></div></div><div class="cap">Наши посиделки</div></div>
+<div class="pol"><div class="cw"><div class="cmask"><video class="cv" src="circle3.mp4#t=0.1" loop muted playsinline webkit-playsinline preload="metadata"></video></div></div><div class="cap">Время вдвоем</div></div>
+<div class="pol"><div class="duo"><div class="sub"><video src="horse_video.mp4#t=0.1" loop muted playsinline webkit-playsinline preload="metadata"></video></div><div class="sub"><img src="horse_photo.jpg" alt="Тренировка"></div></div><div class="cap">То, что ты так любишь (и меня тоже)</div></div>
+<div class="pol"><div class="duo" style="gap:8px"><div class="sub" style="aspect-ratio:1/1"><img src="grid1.jpg" alt="Фото"></div><div class="sub" style="aspect-ratio:1/1"><img src="grid2.jpg" alt="Фото"></div><div class="sub" style="aspect-ratio:1/1"><img src="grid3.jpg" alt="Фото"></div><div class="sub" style="aspect-ratio:1/1"><img src="grid4.jpg" alt="Фото"></div></div><div class="cap">Часы, которые пролетали незаметно</div></div>
+<div class="pol"><div class="duo" style="grid-template-columns:1.45fr 1fr"><div class="sub" style="aspect-ratio:auto;height:210px"><img src="cube1.jpg" alt="Кубический мир 1"></div><div class="sub" style="aspect-ratio:auto;height:210px"><img src="cube2.jpg" alt="Кубический мир 2"></div></div><div class="cap">Вместе даже в кубическом мире</div></div>
+<div class="pol"><div class="trio"><div class="cmask"><video class="cv" src="love1.mp4#t=0.1" loop muted playsinline webkit-playsinline preload="metadata"></video></div><div class="cmask"><video class="cv" src="love2.mp4#t=0.1" loop muted playsinline webkit-playsinline preload="metadata"></video></div><div class="cmask"><video class="cv" src="love3.mp4#t=0.1" loop muted playsinline webkit-playsinline preload="metadata"></video></div></div><div class="cap">Это мы любим ✨</div></div>
+<div class="pol"><div class="cw"><div class="cmask"><video class="cv" src="circle5.mp4#t=0.1" loop muted playsinline webkit-playsinline preload="metadata"></video></div></div><div class="cap">Мой дом стал чуточку ближе тебе</div></div>
+<div class="pol"><div class="frame"><img src="start.jpg" alt="И это только начало"></div><div class="cap">И это только начало</div></div>
+<div class="pol"><div class="cw"><div class="cmask"><video class="cv" src="circle4.mp4#t=0.1" loop muted playsinline webkit-playsinline preload="metadata"></video></div></div><div class="cap">Первый снег вместе</div></div>
+<div class="pol"><div class="cw-duo"><div class="cmask"><video class="cv" src="duo1.mp4#t=0.1" loop muted playsinline webkit-playsinline preload="metadata"></video></div><div class="cmask"><video class="cv" src="duo2.mp4#t=0.1" loop muted playsinline webkit-playsinline preload="metadata"></video></div></div><div class="cap">Не только ради фильма</div></div>
+<div class="pol"><div class="frame"><img src="photo2.jpg" alt="Фото 2"></div><div class="cap">Самые тёплые объятия</div></div>
+<div class="pol"><div class="frame-full"><img src="cute.jpg" alt="Милота"></div><div class="cap">Милота 🥰</div></div>
+<div class="pol"><div class="frame"><img id="gal-img" src="gal1.jpg" alt="Галерея"><div class="gal-nav" style="left:10px" onclick="stepGal(-1)">←</div><div class="gal-nav" style="right:10px" onclick="stepGal(1)">→</div><div id="gal-num" class="gal-cnt">1 / 15</div></div><div class="cap">И еще немножко ✨</div></div>
+<div class="pol"><div class="frame" style="background:#0e0c0b"></div><div class="cap">Здесь будет еще одно наше воспоминание</div></div>
+</div>
+<div class="nw"><button class="btn" onclick="document.querySelectorAll('video').forEach(function(v){v.pause()});document.getElementById('s2').style.display='none';document.getElementById('s3').style.display='flex';window.scrollTo(0,0);launchFw(innerWidth*0.5,innerHeight*0.28,36)">Читать письмо 💌</button></div>
+</div>
+<div id="s3" class="scr">
+<div class="env-stage">
+<div class="env-back"><div class="env-flap"></div><div class="env-front"></div><div class="env-seal">❤️</div></div>
+<div class="postcard">
+<div class="pct"><div class="pcc">Merry<br>Christmas<br>Collection<br><strong>2027</strong></div><div class="pcs">PLACE<br>LOVE<br>STAMP<br>HERE</div></div>
+<div class="pcl">
+<p>Спасибо тебе за этот год. За время, проведённое с тобой, за твой смех и за твою теплоту. С твоим появлением этот год стал намного интереснее. Появился человек, с которым хочется проводить время, гулять, разговаривать обо всём на свете и даже просто ничего не делать.</p>
+<p>Хочу пожелать тебе, чтобы в новом году у тебя получалось всё, к чему ты стремишься, чтобы рядом всегда были близкие люди, которые будут заботиться о тебе, поддерживать в трудные моменты и на которых ты всегда сможешь положиться. И я тоже очень хочу быть таким человеком для тебя. Хочу поддерживать тебя, помогать, когда это нужно, и быть рядом не только в хорошие, но и в трудные моменты.</p>
+<p>А ещё очень хочу, чтобы в новом году у нас было больше совместных приключений, поездок, новых впечатлений и просто счастливых дней.</p>
+</div>
+<div class="lend">Кажется, у нас впереди еще много всего ❤️<br>С Новым годом, любимая!</div>
+<div id="v-btn" class="v-box" onclick="toggleVoice()">
+<div id="v-ico" class="v-play">▶</div>
+<div class="v-waves"><span style="height:8px"></span><span style="height:15px"></span><span style="height:10px"></span><span style="height:18px"></span><span style="height:12px"></span><span style="height:16px"></span><span style="height:9px"></span><span style="height:14px"></span><span style="height:7px"></span></div>
+<div class="v-lbl">Голосовое для тебя 🎙️<br><span style="font-size:.65rem;color:#f3d285;font-weight:400">Нажми, чтобы послушать</span></div>
+</div>
+</div>
+</div>
+<div class="bk" onclick="stopVoice();document.getElementById('s3').style.display='none';document.getElementById('s2').style.display='block';window.scrollTo(0,0)">← Вернуться к фото</div>
+</div>
+<div id="paw-wrap" onclick="pawClick()">
+<svg class="ring-txt" viewBox="0 0 100 100">
+<defs><path id="txtPath" d="M 50,50 m -38,0 a 38,38 0 1,1 76,0 a 38,38 0 1,1 -76,0"/></defs>
+<text fill="#fbe6a2" font-size="11.2" font-weight="600" letter-spacing="2.2"><textPath id="ring-lbl" href="#txtPath">НАЖМИ • НАЖМИ • НАЖМИ •</textPath></text>
+</svg>
+<div id="paw-btn"><svg width="28" height="28" viewBox="0 0 24 24" fill="#1c1108"><circle cx="4.5" cy="9.5" r="2.2"/><circle cx="9" cy="5.5" r="2.2"/><circle cx="15" cy="5.5" r="2.2"/><circle cx="19.5" cy="9.5" r="2.2"/><path d="M12 10.5c-3.5 0-6.5 2.5-6.5 5.5 0 2 1.8 3.5 3.8 3.5 1.2 0 2-.5 2.7-.5s1.5.5 2.7.5c2 0 3.8-1.5 3.8-3.5 0-3-3-5.5-6.5-5.5z"/></svg></div>
+</div>
+<script>
+var galIdx=1;
+function stepGal(d){galIdx+=d;if(galIdx>15)galIdx=1;if(galIdx<1)galIdx=15;document.getElementById('gal-img').src='gal'+galIdx+'.jpg';document.getElementById('gal-num').textContent=galIdx+' / 15'}
+var c=document.getElementById('sc'),x=c.getContext('2d'),w=c.width=innerWidth,h=c.height=innerHeight,p=new Array(110),ic=['❄','❅','❆'];for(var i=0;i<110;i++)p[i]={x:Math.random()*w,y:Math.random()*h,s:10+Math.random()*13,v:.8+Math.random()*1.6,t:ic[i%3],g:i%5===0};setInterval(function(){x.clearRect(0,0,w,h);for(var i=0;i<110;i++){var f=p[i];x.font=f.s+'px sans-serif';x.fillStyle=f.g?'rgba(243,210,133,.82)':'rgba(255,248,231,.82)';x.fillText(f.t,f.x,f.y);f.y+=f.v;f.x+=Math.sin(f.y*.018)*.4;if(f.y>h+15){f.y=-15;f.x=Math.random()*w}}},33);
+var fc=document.getElementById('fw'),fx=fc.getContext('2d'),sparks=[],fCols=['#ffd166','#ff5964','#ffe699','#4ecdc4','#ff9f1c','#ffffff'];fc.width=w;fc.height=h;
+function launchFw(bx,by,cnt){for(var i=0;i<cnt;i++){var a=(Math.PI*2/cnt)*i+Math.random()*.2,sp=1.8+Math.random()*3.8;sparks.push({x:bx,y:by,vx:Math.cos(a)*sp,vy:Math.sin(a)*sp,al:1,c:fCols[i%6]})}}
+function bigSalute(){for(var k=0;k<6;k++)setTimeout(function(){launchFw(w*(.15+Math.random()*.7),h*(.12+Math.random()*.42),42)},k*320)}
+setInterval(function(){if(Math.random()<.45)launchFw(w*(.15+Math.random()*.7),h*(.1+Math.random()*.35),22)},3200);
+setInterval(function(){fx.clearRect(0,0,w,h);for(var i=sparks.length-1;i>=0;i--){var s=sparks[i];fx.globalAlpha=s.al;fx.fillStyle=s.c;fx.beginPath();fx.arc(s.x,s.y,2.2,0,Math.PI*2);fx.fill();s.x+=s.vx;s.y+=s.vy;s.vy+=.06;s.vx*=.97;s.al-=.018;if(s.al<=0)sparks.splice(i,1)}fx.globalAlpha=1},28);
+var dachSvg='<svg viewBox="0 0 180 90" width="22" height="11"><path d="M26 48 Q10 34 8 20" stroke="#5c280e" stroke-width="5.5" fill="none" stroke-linecap="round"/><path d="M36 58 L33 78" stroke="#3d1907" stroke-width="8" stroke-linecap="round"/><path d="M118 58 L122 78" stroke="#3d1907" stroke-width="8" stroke-linecap="round"/><path d="M26 46 C26 35 45 34 78 34 C110 34 128 35 130 47 C132 58 112 62 78 62 C44 62 26 57 26 46 Z" fill="#6e3112"/><path d="M42 57 Q78 65 116 56" stroke="#d4844a" stroke-width="6.5" fill="none" stroke-linecap="round"/><path d="M46 58 L50 80" stroke="#6e3112" stroke-width="8.5" stroke-linecap="round"/><path d="M128 58 L124 80" stroke="#6e3112" stroke-width="8.5" stroke-linecap="round"/><path d="M122 38 C124 22 142 16 154 24 C162 29 175 30 176 37 C177 44 162 46 150 45 C140 45 130 48 122 38 Z" fill="#6e3112"/><circle cx="175" cy="35" r="3.8" fill="#170903"/><path d="M132 25 C121 28 119 52 130 55 C140 57 144 37 138 26 Z" fill="#471d08"/><circle cx="151" cy="29" r="3.4" fill="#170903"/><path d="M119 36 L131 53" stroke="#d4af37" stroke-width="5" stroke-linecap="round"/></svg>';
+function burstDachs(cx,cy,count){var hs=['❤️','💕','💛'];for(var i=0;i<count;i++){var el=document.createElement('div');el.className='fly-item';if(i%2===0){el.innerHTML=dachSvg;el.style.left=(cx-11)+'px';el.style.top=(cy-5)+'px'}else{el.textContent=hs[i%3];el.style.fontSize='0.72rem';el.style.left=(cx-6)+'px';el.style.top=(cy-6)+'px'}var ang=(Math.PI*2/count)*i+(Math.random()*.5-.25),dist=45+Math.random()*55;el.style.setProperty('--dx',Math.cos(ang)*dist+'px');el.style.setProperty('--dy',(Math.sin(ang)*dist-25)+'px');document.body.appendChild(el);setTimeout(function(node){node.remove()},1400,el)}}
+var comps=["Ты моё солнышко ☀️","У тебя самая прекрасная улыбка ✨","Ты самая милая 🥰","Ты настоящее сокровище 💎","Ты самая дорогая ❤️","Самая красивая ✨","Моё счастье 💫","Прелесть моя 💖","Та самая, особенная ✨","Просто вау! 😍","Пупсик 🥰","Обаяшка 💕","Булочка моя 🥐❤️","Невероятная ✨","Ты мой самый любимый человек ❤️","С тобой всегда так тепло и спокойно 🥰","Ты моё главное чудо ✨","Моя самая родная 💖","Ты делаешь каждый мой день лучше ☀️","Моё любимое уведомление в телефоне 📱❤️","Котёнок мой 🐾","Зайка моя 🐰❤️","Самая сладкая конфетка 🍬","Чудо моё расчудесное ✨","Малышка моя 💕","Золотце моё ✨","Самая уютная девочка в мире 🥰","В твоих глазах можно утонуть ✨","Ты прекрасна без всяких фильтров 😍","От твоей улыбки тает весь снег ❄️❤️","У тебя самый заразительный смех 😄💛","Ты с каждым днём всё красивее 🌹","Невозможно налюбоваться тобой 😍","Обожаю твоё чувство юмора 😂❤️","Ты невероятно добрая и искренняя 💖","С тобой даже молчать в кайф 🤍","Ты лучшая, и с этим не поспоришь 👑","Как же мне с тобой повезло 🍀❤️","Просто космос! 🌌✨"],cIdx=0;
+function pawClick(){document.getElementById('ring-lbl').textContent='ЖМИ ЕЩЁ • ЖМИ ЕЩЁ • ЖМИ •';var wrap=document.getElementById('paw-wrap'),btn=document.getElementById('paw-btn');btn.style.transform='scale(0.86)';setTimeout(function(){btn.style.transform='scale(1)'},120);var nx=16+Math.random()*(w-125),ny=70+Math.random()*(h-185);wrap.style.right='auto';wrap.style.bottom='auto';wrap.style.left=nx+'px';wrap.style.top=ny+'px';var pop=document.createElement('div');pop.className='comp-pop';pop.textContent=comps[cIdx%comps.length];cIdx++;pop.style.left=(28+Math.random()*44)+'vw';pop.style.top=(22+Math.random()*52)+'vh';document.body.appendChild(pop);setTimeout(function(el){el.remove()},3200,pop);for(var k=0;k<3;k++)burstDachs(w*(.3+Math.random()*.4),h*(.3+Math.random()*.4),4)}
+var fTimer;
+function fadeMusic(t){var m=document.getElementById('m');clearInterval(fTimer);fTimer=setInterval(function(){if(Math.abs(m.volume-t)<0.04){m.volume=t;clearInterval(fTimer)}else{m.volume+=(m.volume<t?0.04:-0.04)}},35)}
+function toggleVoice(){var v=document.getElementById('v-msg'),box=document.getElementById('v-btn'),ico=document.getElementById('v-ico');if(v.paused){fadeMusic(0.1);v.volume=1;v.play().then(function(){box.classList.add('playing');ico.textContent='❚❚'}).catch(function(){alert('Переконвертируй voice.mp3 в настоящий MP3-файл — сейчас он в формате OGG из Telegram')})}else{stopVoice()}}
+function stopVoice(){var v=document.getElementById('v-msg'),box=document.getElementById('v-btn'),ico=document.getElementById('v-ico');v.pause();v.currentTime=0;fadeMusic(0.9);box.classList.remove('playing');ico.textContent='▶'}
+document.addEventListener('click',function(e){if(e.target.closest('#paw-wrap')||e.target.closest('#v-btn')||e.target.closest('.gal-nav'))return;burstDachs(e.clientX,e.clientY,6)});
+</script>
+</body>
+</html>
